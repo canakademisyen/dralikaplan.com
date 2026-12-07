@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-07",
  "orcid": "0000-0002-6019-6178",
  "works": [
   {
@@ -21,7 +21,7 @@
    "venue": "Health Sciences Quarterly",
    "year": 2026,
    "date": "2026-10-20",
-   "type": "article",
+   "type": "review",
    "doi": "10.26900/hsq.3264",
    "volume": "6",
    "issue": "4",
@@ -271,9 +271,9 @@
    "issue": "1",
    "pages": "e13097",
    "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/inr.13097",
-   "citations": 15,
+   "citations": 16,
    "citations_by_year": {
-    "2026": 12,
+    "2026": 13,
     "2025": 3
    },
    "keywords": [
@@ -419,9 +419,10 @@
    "issue": "2",
    "pages": "273-283",
    "oa_url": "https://jag.journalagent.com/z4/download_fulltext.asp?pdir=shyd&plng=tur&un=SHYD-94557",
-   "citations": 7,
+   "citations": 8,
    "citations_by_year": {
     "2026": 1,
+    "2025": 1,
     "2024": 3,
     "2023": 1,
     "2022": 2
@@ -457,7 +458,7 @@
    "2026": 18
   },
   "unmatched": [],
-  "fetched": "2026-11-30"
+  "fetched": "2026-12-07"
  },
- "scholar_updated": "2026-11-30"
+ "scholar_updated": "2026-12-07"
 }
