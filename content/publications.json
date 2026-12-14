@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-14",
  "orcid": "0000-0002-6019-6178",
  "works": [
   {
@@ -271,9 +271,9 @@
    "issue": "1",
    "pages": "e13097",
    "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/inr.13097",
-   "citations": 16,
+   "citations": 17,
    "citations_by_year": {
-    "2026": 13,
+    "2026": 14,
     "2025": 3
    },
    "keywords": [
@@ -458,7 +458,7 @@
    "2026": 18
   },
   "unmatched": [],
-  "fetched": "2026-12-07"
+  "fetched": "2026-12-14"
  },
- "scholar_updated": "2026-12-07"
+ "scholar_updated": "2026-12-14"
 }
